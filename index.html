@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>戴夏海天 | TI2026 专项邀请</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <div class="top-nav" aria-label="页面导航">
+        <button class="nav-item is-active" type="button">主页</button>
+        <button class="nav-item" type="button">场馆|票务</button>
+        <div class="lang-switch" aria-label="语言切换">
+          <span>EN</span>
+          <span class="active">中文</span>
+        </div>
+      </div>
+
+      <section class="hero" aria-labelledby="invite-title">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="hero-vignette" aria-hidden="true"></div>
+
+        <aside class="side-mark" aria-hidden="true">
+          <span>主页</span>
+          <strong>01</strong>
+          <em>/02</em>
+        </aside>
+
+        <div class="invite-panel">
+          <p class="eyebrow">THE INTERNATIONAL 2026 · SPECIAL INVITATION</p>
+          <h1 id="invite-title">戴夏海天</h1>
+          <p class="subtitle">上海集结令已送达</p>
+          <p class="body-copy">
+            今年八月，顶尖 Dota2 战队将再次云集上海。你已被列入本次国际邀请赛专项观赛名单，等待通过天梯分校验后解锁专属席位。
+          </p>
+
+          <div class="event-strip" aria-label="赛事信息">
+            <div>
+              <span>地点</span>
+              <strong>上海 · 东方体育中心</strong>
+            </div>
+            <div>
+              <span>总决赛</span>
+              <strong>8 月 23 日</strong>
+            </div>
+            <div>
+              <span>状态</span>
+              <strong>待解锁</strong>
+            </div>
+          </div>
+
+          <button class="unlock-btn" id="unlockBtn" type="button">
+            <span class="btn-text">解锁专属名额</span>
+            <span class="btn-loader" aria-hidden="true"></span>
+          </button>
+
+          <p class="fine-print">系统将核验 Steam 身份、赛事热情与天梯分。前两项已经爆表。</p>
+        </div>
+
+        <div class="ticket-card" aria-label="邀请凭证">
+          <span class="ticket-label">INVITE PASS</span>
+          <strong>TI2026</strong>
+          <p>Player: 戴夏海天</p>
+          <p>Queue: Immortal Only</p>
+          <div class="rank-meter">
+            <span style="width: 42%"></span>
+          </div>
+          <small>MMR CHECK PENDING</small>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal" id="resultModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+      <div class="modal-backdrop" data-close></div>
+      <div class="modal-card">
+        <button class="close-btn" type="button" aria-label="关闭" data-close>×</button>
+        <p class="modal-kicker">解锁失败</p>
+        <h2 id="modalTitle">天梯分不足</h2>
+        <p>
+          戴夏海天选手的观赛热情已达到 TI 标准，但当前天梯分未满足专项邀请门槛。请先赢下三把，再来挑战解锁。
+        </p>
+        <button class="modal-action" type="button" data-close>继续上分</button>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
